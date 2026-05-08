@@ -1,0 +1,14 @@
+Repositorio:
+Es una carpeta especial donde Git guarda todo el historial de un proyecto. 
+Ahí se registran todos los archivos y cada cambio que hacemos con fecha y autor. 
+Es como la caja fuerte del proyecto y puede estar en tu PC o en GitHub.
+
+Commit:
+Es una foto del proyecto en un momento específico. Cuando hago git commit guardo 
+los cambios que agregué con git add y les pongo un mensaje explicando qué hice. 
+Cada commit tiene un código único y sirve para volver atrás si algo sale mal.
+
+Push:
+Es el comando para subir mis commits locales a GitHub. Con git push envío todo 
+lo que guardé en mi computadora al repositorio en internet. Así el profe puede 
+ver mi trabajo y tengo un respaldo en la nube.

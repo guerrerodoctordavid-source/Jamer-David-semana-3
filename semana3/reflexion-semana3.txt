@@ -1,0 +1,8 @@
+Es importante usar Git en los proyectos de software porque permite llevar un registro 
+detallado de cada cambio que se hace. Si algo falla, puedo revisar el historial y 
+volver a una versión anterior que sí funcionaba. También ayuda cuando varias personas 
+trabajan en el mismo proyecto, porque Git organiza quién hizo qué cambio y cuándo. 
+La trazabilidad es clave para entender cómo evoluciona el código y encontrar errores 
+más fácil. Sin Git sería muy difícil trabajar en equipo o recuperar archivos perdidos. 
+Además, al subir el proyecto a GitHub tengo un respaldo en internet y puedo mostrar 
+mi trabajo. En resumen, Git da orden, seguridad y control sobre el desarrollo del software.
